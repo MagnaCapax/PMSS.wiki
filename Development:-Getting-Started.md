@@ -1,4 +1,4 @@
-# Setting up Development Enviroment with GitHub
+# Setting up Development Environment with GitHub
 
 ---
 
@@ -10,14 +10,13 @@
   - [2.2 Setting up GitHub](#22-setting-up-github)
     - [2.2.1 Forking](#221-forking)
     - [2.2.2 Getting the SSH link](#222-getting-the-ssh-link)
-- [3. Setting up the Development Enviroment](#3-setting-up-the-development-enviroment)
+- [3. Setting up the Development Environment](#3-setting-up-the-development-environment)
   - [3.1 Initializing Git](#31-initializing-git)
 - [4. Contributing](#4-contributing)
   - [4.1 Creating a new local branch](#41-creating-a-new-local-branch)
   - [4.2 Making your change](#42-making-your-change)
   - [4.3 Staging and committing your changes](#43-staging-and-committing-your-changes)
-  - [4.4 Pushing your changes into your fork](#44-pushing-your-changes-into-your-fork)
-  - [4.5 Opening a Pull Request](#45-opening-a-pull-request)
+  - [4.4 Opening a Pull Request](#45-opening-a-pull-request)
 
 ### 1. Introduction
 
@@ -48,7 +47,7 @@ In order to start contributing to the PMSS, you must have the PMSS installed on 
 
     ![cloning_with_ssh](https://i.imgur.com/a33O7xw.png)
 
-### 3. Setting up the Development Enviroment
+### 3. Setting up the Development Environment
 
 - #### 3.1 Initializing Git
 
@@ -101,29 +100,45 @@ Before contributing, make sure you check out our general guidelines:
 
   ![making_changes](https://i.imgur.com/IGiJ32j.png)
 
-- #### 4.3 Staging and committing your changes
+- #### 4.3 Staging, committing and pushing your changes
+
+  ##### Using the Command Line Interface (CLI):
+
+  Staging/adding files:
 
   ```
   git add [your_changed_file(s)]
   ```
 
-  and
+  Writing a commit message:
 
   ```
   git commit -m "[your_message]"
   ```
 
-- #### 4.4 Pushing your changes
+  pushing your changes:
 
   ```
-  git push --set-upstream origin [your_branch_name]
+  git push origin [branch_name]
   ```
 
-  ![pushing](https://i.imgur.com/DyAq3cU.png)
+  ##### Using the VS Code Git Extension:
 
-- #### 4.5 Opening a Pull Request
+  Stage/add the changed files
 
-  In your forked repository, you will see a prompt like this
+  ![staging](https://i.imgur.com/HePtORj.png)
+
+  Write a descriptive commit message
+
+  ![commit_msg](https://i.imgur.com/PwG3DPy.png)
+
+  <br>
+
+  ##### Afterwards, click on the 'Publish Branch' button to push your local branch upstream.
+
+- #### 4.4 Opening a Pull Request
+
+  On the main page of your forked repository, you will see a prompt like this
 
   ![create_pr](https://i.imgur.com/mDhM6Oq.png)
 
